@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f8f7f3"><title>AutoScope 360</title><style>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#faf8f3"><title>AutoScope 360</title><style>
 :root{color-scheme:dark;--bg:#101317;--panel:#1b2026;--line:#343c45;--accent:#d5efab;--muted:#acb5bf}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f3f5f6;font:15px/1.55 system-ui,sans-serif}header{position:sticky;top:0;z-index:5;background:#101317f5;border-bottom:1px solid var(--line);padding:15px max(18px,4vw);display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}header strong{letter-spacing:.14em;font-size:20px}header strong span,.eyebrow,a{color:var(--accent)}header small{color:var(--muted)}nav,.tabs{display:flex;flex-wrap:wrap;gap:8px}button,select{font:inherit;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 14px;cursor:pointer}button:hover{border-color:var(--accent)}button.on{background:var(--accent);color:#111912;font-weight:650}main{max-width:1280px;margin:auto;padding:38px max(18px,4vw) 70px}h1{font-size:clamp(38px,6vw,72px);letter-spacing:-.055em;line-height:1.06;margin:10px 0 15px}h2{font-size:28px;letter-spacing:-.035em;margin:8px 0}h3{margin:0 0 10px}p{color:var(--muted);margin:8px 0 15px}a{display:inline-block;margin:6px 12px 6px 0}.eyebrow{text-transform:uppercase;letter-spacing:.17em;font-size:11px;font-weight:650}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:25px 0}.car{text-align:left;min-height:154px;display:flex;flex-direction:column;gap:8px;padding:16px;background:linear-gradient(145deg,#29323b,#181c21)}.car.on{background:#29362b;color:#fff;border-color:var(--accent)}.car strong{font-size:20px;line-height:1.2}.car small{color:var(--muted)}.stripe{height:4px;width:44px;border-radius:10px}.section{border-top:1px solid var(--line);padding-top:24px}.heading{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:16px 0}.panel,.stat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}.stat small{display:block;color:var(--muted)}.stat b{font-size:21px}.tabs{margin:15px 0}.cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}.scroll{overflow:auto;border:1px solid var(--line);border-radius:12px}table{width:100%;border-collapse:collapse;min-width:510px;text-align:left}th,td{padding:13px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#282e35}td:first-child{color:var(--muted)}.unknown{color:#d7bb83}.good{color:var(--accent)}.row{display:flex;justify-content:space-between;gap:14px;border-bottom:1px solid var(--line);padding:9px 0}.notice{border:1px dashed #64717e;border-radius:12px;padding:18px;margin:16px 0;color:var(--muted)}.controls{display:grid;gap:8px}.controls button{text-align:left}.viewer{background:radial-gradient(ellipse at 50% 80%,#333c43,#14171b 65%);min-height:280px;display:grid;place-items:center;text-align:center;border-radius:12px;overflow:hidden;margin:15px 0}.viewer canvas{width:100%;height:auto;display:block;cursor:grab;touch-action:none}.empty{padding:30px;max-width:500px}.empty strong{font-size:40px;color:var(--accent)}label{display:block;margin:12px 0}input[type=file]{max-width:100%;font:inherit}select{width:100%}footer{padding:24px;text-align:center;color:var(--muted);border-top:1px solid var(--line);font-size:12px}@media(max-width:650px){nav{order:3;width:100%}nav button{flex:1;font-size:13px;padding:9px 5px}.cards{grid-template-columns:1fr 1fr}.car{min-height:130px;padding:12px}.cols{grid-template-columns:1fr}main{padding-top:22px}.panel{padding:14px}.stat b{font-size:18px}}
 a{color:var(--accent)} summary{cursor:pointer} .visual-portal{padding:clamp(18px,4vw,36px);border-radius:12px;background:radial-gradient(ellipse at 90% 0%,#303e32,#191e24 65%);margin:15px 0}.visual-links{display:grid;gap:10px;margin:20px 0}.visual-link{display:flex;justify-content:space-between;align-items:center;gap:12px;text-decoration:none;border:1px solid var(--line);border-radius:10px;padding:16px;background:#181d23}.visual-link:first-child{border-color:var(--accent)}.visual-link strong{display:block;font-size:16px;color:var(--accent)}.visual-link small{display:block;color:var(--muted);margin-top:4px}.local-view{margin:18px 0;padding:15px;border:1px solid var(--line);border-radius:10px}.local-view summary{cursor:pointer;color:var(--accent);font-weight:600}.local-view .viewer{margin:15px 0}
 .immersive{padding:clamp(12px,2vw,22px)}.visual-portal{padding:clamp(12px,2vw,24px);margin:10px 0;background:linear-gradient(145deg,#252e2a,#191e24 65%)}.embed-stage{position:relative;min-height:280px;height:clamp(300px,53vw,600px);background:#0b0e10;border:1px solid var(--line);border-radius:12px;overflow:hidden;display:grid;place-items:center;margin-top:16px}.embed-stage iframe{width:100%;height:100%;border:0;display:block}.viewer-kind{display:inline-block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}.credit-bar{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:10px 0;font-size:12px;color:var(--muted)}.cockpit-strip{border:1px solid var(--line);border-radius:12px;padding:16px;margin:16px 0}.control-explanation{background:#222932;border-radius:8px;padding:14px}.embed-stage .empty{max-width:450px;padding:20px;text-align:center}.embed-stage .empty strong{font-size:40px;color:var(--accent)}@media(max-width:640px){.embed-stage{height:340px;min-height:280px}.credit-bar{font-size:11px}.visual-portal{padding:10px}.immersive .heading{gap:4px}.immersive .tabs{margin:8px 0}}
@@ -184,6 +184,125 @@ header nav button.on::before{content:"";position:absolute;top:-1px;left:10px;rig
  header nav button.on{min-height:30px;padding:6px 12px;}
  .model-line .rail{max-height:64px;}
  .model-line .picker-label{padding-top:8px;}
+}
+
+/* V6.2 — Ivory Luxe: visual overrides only */
+:root {
+  color-scheme: light;
+  --bg: #faf8f3;
+  --panel: #ffffff;
+  --line: #e9e4dc;
+  --ink: #2b2926;
+  --muted: #77716a;
+  --accent: #625548;
+  --soft: #f3eee6;
+  --unknown: #8b6841;
+  --shadow-xs: 0 1px 3px #392b1910;
+  --shadow-sm: 0 3px 8px #392b1908, 0 1px 2px #392b1908;
+  --shadow-md: 0 8px 24px #392b190d, 0 2px 5px #392b1908;
+  --shadow-lg: 0 16px 42px #392b1917, 0 3px 9px #392b1908;
+}
+body {
+  color: var(--ink);
+  background: linear-gradient(180deg, #faf8f3 0%, #fdfcf9 38%, #ffffff 100%);
+}
+.app-ready header {
+  background: linear-gradient(180deg, #fffefa, #faf8f3);
+  border-color: var(--line);
+}
+.workspace-top {
+  background: #faf8f3;
+  border-color: var(--line);
+  box-shadow: 0 4px 14px #392b1909;
+  position: relative;
+  z-index: 3;
+}
+.content-scroll {
+  background: linear-gradient(180deg, #faf8f3 0%, #fdfcf9 24%, #ffffff 75%);
+}
+header nav button {
+  background: linear-gradient(180deg, #f7f3ed, #eee9e1);
+  border-color: #e1dbd1;
+  color: var(--muted);
+  box-shadow: 0 -2px 5px #392b1905;
+}
+header nav button.on {
+  background: linear-gradient(180deg, #ffffff, #faf8f3);
+  border-color: #e1dbd1;
+  border-bottom-color: #faf8f3;
+  color: var(--ink);
+  box-shadow: 0 -3px 10px #392b1909;
+}
+header nav button.on::before {
+  background: linear-gradient(90deg, #d9c8b1, #99836a);
+}
+button, select {
+  background: #ffffff;
+  color: var(--ink);
+  border-color: var(--line);
+}
+.chip {
+  background: #fff;
+  color: var(--muted);
+  border-color: var(--line);
+  box-shadow: var(--shadow-xs);
+}
+button.on, .chip.on {
+  background: linear-gradient(180deg, #fbf8f3, #f0e9df);
+  color: #56493b;
+  border-color: #dacfc1;
+  box-shadow: var(--shadow-xs);
+}
+.section-tab.on {
+  background: transparent;
+  color: var(--accent);
+  box-shadow: none;
+}
+.section-tab.on::after { background: #a48d71; }
+.step { background: transparent; }
+.heart { color: #82705e; }
+.heart.selected { background: #f3eee6; }
+.panel, .stat, .slot, .visual-link, .feature-photos figure, .spec-group {
+  background: #ffffff;
+  border-color: var(--line);
+  box-shadow: var(--shadow-sm);
+}
+.slot.on { background: #f7f2ea; border-color: #dacfc1; }
+.overview-hero {
+  background: linear-gradient(130deg, #fffefa, #f7f3ed 52%, #ffffff);
+  border-color: #e9e2d8;
+  box-shadow: var(--shadow-md);
+}
+.primary-action {
+  background: linear-gradient(180deg, #6c5f51, #514639);
+  color: #fffdf9;
+  border: 0;
+  box-shadow: var(--shadow-sm);
+}
+.secondary-action { color: var(--accent); }
+.spec-filter { background: #fcfbf8; }
+.visual-portal, .control-explanation, .notice, .feature-value {
+  background: linear-gradient(145deg, #fbfaf7, #f4f0e9);
+  border-color: var(--line);
+}
+.viewer, .embed-stage {
+  background: radial-gradient(ellipse at 50% 65%, #ffffff, #f2eee7);
+  border-color: var(--line);
+  box-shadow: inset 0 1px 5px #392b1909, var(--shadow-sm);
+}
+.feature-photos figure { background: #fff; }
+.feature-photos img { background: #f8f6f2; }
+.scroll { background: #fff; box-shadow: var(--shadow-sm); }
+th { background: #f3eee7; color: #51473c; }
+td, .row { border-bottom-color: #eeeae4; }
+.good { color: #625548; }
+#feature-sheet { background: #fffefa; box-shadow: var(--shadow-lg); }
+#feature-sheet::backdrop { background: #29241e55; }
+button:focus-visible, a:focus-visible, select:focus-visible {
+  outline-color: #a48d71;
+}
+@media (hover: hover) {
+  .visual-link:hover, .primary-action:hover { box-shadow: var(--shadow-md); }
 }
 
 </style></head><body><header><strong>AUTO<span>SCOPE</span> 360</strong><nav><button data-page="showroom">Showroom</button><button data-page="compare">Compare</button><button data-page="saved">Saved</button></nav><small class="edition">16 MODELS</small></header><main id="main"><div class="eyebrow">Singapore · Personal car collection</div><h1>Know your next car.</h1><p>Readable preview of AutoScope 360. Expand a car below for its equipment and control guide. Open the file in a JavaScript-enabled browser for interactive comparison and local 360° viewers.</p><div class="notice">Authentic built-in 360° images are not yet included. Official manufacturer references are provided below. Unverified equipment is not necessarily unavailable.</div><details class="panel" style="margin:12px 0" open><summary style="cursor:pointer;font-weight:bold;font-size:20px">MINI Countryman Electric</summary><p>Electric · SUV · U25</p><div class="scroll"><table><thead><tr><th>Specification</th><th>E Classic</th><th>SE ALL4 Favoured</th></tr></thead><tbody><tr><td>Power</td><td>150 kW</td><td>230 kW</td></tr><tr><td>0–100 km/h</td><td>8.6 s</td><td>5.6 s</td></tr><tr><td>Range / battery / efficiency</td><td>462 km WLTP</td><td>432 km WLTP</td></tr><tr><td>Drivetrain</td><td>Front-wheel drive</td><td>All-wheel drive</td></tr><tr><td>Apple CarPlay</td><td>Wireless</td><td>Wireless</td></tr><tr><td>Android Auto</td><td>Wireless</td><td>Wireless</td></tr><tr><td>Infotainment</td><td>Round OLED / OS 9</td><td>Round OLED / OS 9</td></tr><tr><td>Drive modes</td><td>Standard</td><td>Standard</td></tr></tbody></table></div><h3 style="margin-top:20px">Control guide</h3><details style="padding:8px 0;border-bottom:1px solid var(--line)"><summary>Circular OLED</summary><p>Central screen for infotainment, navigation, media and vehicle settings.</p></details><details style="padding:8px 0;border-bottom:1px solid var(--line)"><summary>Gear toggle</summary><p>Select driving direction; consult the manual for operating conditions.</p></details><details style="padding:8px 0;border-bottom:1px solid var(--line)"><summary>Parking brake</summary><p>Applies or releases the electronic parking brake.</p></details><details style="padding:8px 0;border-bottom:1px solid var(--line)"><summary>Experience Modes</summary><p>Changes driving and cabin themes; MINI describes Core, Green and Go-Kart modes.</p></details><details style="padding:8px 0;border-bottom:1px solid var(--line)"><summary>Apple CarPlay</summary><p>Connect a compatible iPhone wirelessly via MINI OS 9.</p></details><p><a href="https://www.mini.com.sg/en_SG/home/range/all-electric-mini-countryman.html">Official model and gallery</a></p><p><a href="https://www.mini.com.sg/en_SG/home/range/all-electric-mini-countryman/driving-experience.html">Performance</a></p><p><a href="https://www.mini.com.sg/en_SG/home/range/all-electric-mini-countryman/interior.html">Interior &amp; toggles</a></p><p><a href="https://www.mini.com.sg/en_SG/home/mini-digital-experience.html">Digital features</a></p></details><details class="panel" style="margin:12px 0" open><summary style="cursor:pointer;font-weight:bold;font-size:20px">BMW 1 Series</summary><p>Petrol · Hatchback · F70</p><div class="scroll"><table><thead><tr><th>Specification</th><th>116 M Sport</th><th>M135 xDrive</th></tr></thead><tbody><tr><td>Power</td><td>90 kW</td><td>221 kW</td></tr><tr><td>0–100 km/h</td><td>9.8 s</td><td>4.9 s</td></tr><tr><td>Range / battery / efficiency</td><td>6.6–5.9 L/100 km</td><td>8.1–7.6 L/100 km</td></tr><tr><td>Drivetrain</td><td>Front-wheel drive</td><td>All-wheel drive</td></tr><tr><td>Apple CarPlay</td><td>Standard</td><td>Standard</td></tr><tr><td>Android Auto</td><td>Standard</td><td>Standard</td></tr><tr><td>Infotainment</td><td>10.7″ / OS 9</td><td>10.7″ / OS 9</td></tr><tr><td>Head-up display</td><td>Not listed as standard</td><td>Standard</td></tr><tr><td>Premium audio</td><td>Not listed as standard</td><td>Harman Kardon</td></tr><tr><td>Driver seat memory</td><td>Standard</td><td>Standard</td></tr><tr><td>Digital key</td><td>Standard</td><td>Standard</td></tr><tr><td>Wireless charging</td><td>Standard</td><td>Standard</td></tr><tr><td>Dual-zone climate</td><td>Standard</td><td>Standard</td></tr><tr><td>Ambient lighting</td><td>Standard</td><td>Standard</td></tr></tbody></table></div><h3 style="margin-top:20px">Control guide</h3><details style="padding:8px 0;border-bottom:1px solid var(--line)"><summary>Curved display</summary><p>10.25-inch instrument display and 10.7-inch touchscreen; shows driving information and controls multimedia.</p></details><details style="padding:8px 0;border-bottom:1px solid var(--line)"><summary>Steering wheel controls</summary><p>Operate media and equipped driver assistance functions. Exact buttons need manual verification.</p></details><details style="padding:8px 0;border-bottom:1px solid var(--line)"><summary>Climate controls</summary><p>Set temperature and airflow; dual-zone climate is listed for both trims.</p></details><details style="padding:8px 0;border-bottom:1px solid var(--line)"><summary>Seat memory</summary><p>Recall a saved driver seat position.</p></details><details style="padding:8px 0;border-bottom:1px solid var(--line)"><summary>Head-up display</summary><p>Projects driving information into the driver’s field of view; standard on the performance variant.</p></details><details style="padding:8px 0;border-bottom:1px solid var(--line)"><summary>Apple CarPlay</summary><p>Access compatible iPhone apps via BMW ConnectedDrive.</p></details><p><a href="https://www.bmw.com.sg/en/all-models/1-series/bmw-1-series/bmw-1-series.html">Official model and gallery</a></p><p><a href="https://www.bmw.com.sg/content/dam/bmw/marketASIA/bmw_com_sg/en_sg/pdf/BMW_SG_Spec_card_1_series_2026.pdf.asset.1772795713519.pdf">Singapore equipment card</a></p><p><a href="https://www.bmw.com.sg/en/all-models/1-series/bmw-1-series/bmw-1-series-technical-data.html">Technical data</a></p></details><details class="panel" style="margin:12px 0" open><summary style="cursor:pointer;font-weight:bold;font-size:20px">BMW 2 Series Gran Coupé</summary><p>Petrol · Four-door coupé · F74</p><div class="scroll"><table><thead><tr><th>Specification</th><th>216 M Sport</th><th>M235 xDrive</th></tr></thead><tbody><tr><td>Power</td><td>90 kW</td><td>221 kW</td></tr><tr><td>0–100 km/h</td><td>9.9 s</td><td>4.9 s</td></tr><tr><td>Range / battery / efficiency</td><td>6.6–5.9 L/100 km</td><td>8.2–7.5 L/100 km</td></tr><tr><td>Drivetrain</td><td>Front-wheel drive</td><td>All-wheel drive</td></tr><tr><td>Apple CarPlay</td><td>Standard</td><td>Standard</td></tr><tr><td>Android Auto</td><td>Standard</td><td>Standard</td></tr><tr><td>Infotainment</td><td>10.7″ / OS 9</td><td>10.7″ / OS 9</td></tr><tr><td>Head-up display</td><td>Not listed as standard</td><td>Standard</td></tr><tr><td>Premium audio</td><td>Not listed as standard</td><td>Harman Kardon</td></tr><tr><td>Driver seat memory</td><td>Standard</td><td>Standard</td></tr><tr><td>Digital key</td><td>Standard</td><td>Standard</td></tr><tr><td>Wireless charging</td><td>Standard</td><td>Standard</td></tr><tr><td>Dual-zone climate</td><td>Standard</td><td>Standard</td></tr><tr><td>Ambient lighting</td><td>Standard</td><td>Standard</td></tr></tbody></table></div><h3 style="margin-top:20px">Control guide</h3><details style="padding:8px 0;border-bottom:1px solid var(--line)"><summary>Curved display</summary><p>10.25-inch instrument display and 10.7-inch touchscreen; shows driving information and controls multimedia.</p></details><details style="padding:8px 0;border-bottom:1px solid var(--line)"><summary>Steering wheel controls</summary><p>Operate media and equipped driver assistance functions. Exact buttons need manual verification.</p></details><details style="padding:8px 0;border-bottom:1px solid var(--line)"><summary>Climate controls</summary><p>Set temperature and airflow; dual-zone climate is listed for both trims.</p></details><details style="padding:8px 0;border-bottom:1px solid var(--line)"><summary>Seat memory</summary><p>Recall a saved driver seat position.</p></details><details style="padding:8px 0;border-bottom:1px solid var(--line)"><summary>Head-up display</summary><p>Projects driving information into the driver’s field of view; standard on the performance variant.</p></details><details style="padding:8px 0;border-bottom:1px solid var(--line)"><summary>Apple CarPlay</summary><p>Access compatible iPhone apps via BMW ConnectedDrive.</p></details><p><a href="https://www.bmw.com.sg/en/all-models/2-series/gran-coupe/bmw-2-series-gran-coupe.html">Official model and gallery</a></p><p><a href="https://www.bmw.com.sg/content/dam/bmw/marketASIA/bmw_com_sg/en_sg/pdf/BMW_SG_Spec_card_2_Series_Gran_Coupe_2026.pdf.asset.1772795713235.pdf">Singapore equipment card</a></p><p><a href="https://www.bmw.com.sg/en/all-models/2-series/gran-coupe/bmw-2-series-gran-coupe-technical-data.html">Technical data</a></p></details><details class="panel" style="margin:12px 0" open><summary style="cursor:pointer;font-weight:bold;font-size:20px">Mercedes-Benz CLA Electric</summary><p>Electric · Four-door coupé · C174</p><div class="scroll"><table><thead><tr><th>Specification</th><th>CLA 200 Progressive</th><th>CLA 250+ AMG Line Sport</th></tr></thead><tbody><tr><td>Power</td><td>110 kW</td><td>Unverified</td></tr><tr><td>0–100 km/h</td><td>9.9 s</td><td>Unverified</td></tr><tr><td>Range / battery / efficiency</td><td>58 kWh usable</td><td>Unverified</td></tr><tr><td>Drivetrain</td><td>Rear-wheel drive</td><td>Unverified</td></tr><tr><td>Apple CarPlay</td><td>Wireless · Digital Extra</td><td>Wireless · Digital Extra</td></tr><tr><td>Android Auto</td><td>Wireless · Digital Extra</td><td>Wireless · Digital Extra</td></tr><tr><td>Infotainment</td><td>14″ central MBUX</td><td>14″ central MBUX</td></tr><tr><td>Head-up display</td><td>Fitment unverified</td><td>Fitment unverified</td></tr><tr><td>Digital key</td><td>Digital Extra · verify</td><td>Digital Extra · verify</td></tr><tr><td>Wireless charging</td><td>Fitment unverified</td><td>Fitment unverified</td></tr><tr><td>DC charging</td><td>200 kW max</td><td>Unverified</td></tr></tbody></table></div><h3 style="margin-top:20px">Control guide</h3><details style="padding:8px 0;border-bottom:1px solid var(--line)"><summary>MBUX central display</summary><p>14-inch screen for infotainment, navigation and vehicle settings.</p></details><details style="padding:8px 0;border-bottom:1px solid var(--line)"><summary>Driver display</summary><p>10.25-inch screen showing driving information.</p></details><details style="padding:8px 0;border-bottom:1px solid var(--line)"><summary>Steering wheel controls</summary><p>Control media and equipped driver assistance; verify exact layout.</p></details><details style="padding:8px 0;border-bottom:1px solid var(--line)"><summary>Door seat controls</summary><p>Adjust electric seats and recall memory where fitted.</p></details><details style="padding:8px 0;border-bottom:1px solid var(--line)"><summary>Apple CarPlay</summary><p>Wireless smartphone integration is described as a Digital Extra; verify activation and package.</p></details><details style="padding:8px 0;border-bottom:1px solid var(--line)"><summary>Charging settings</summary><p>Set charging preferences and plan charging stops with equipped navigation.</p></details><p><a href="https://www.mercedes-benz.com.sg/passengercars/models/saloon/cla-electric/overview.html">Official model and gallery</a></p><p><a href="https://www.mercedes-benz.com.sg/passengercars/buy/new-car/search-results.html/vehicleCategory-new-passenger-cars/modelIdentifier-CLA/sortType-price-asc">Local vehicle listings</a></p><p><a href="https://www.mercedes-benz.com.sg/passengercars/configurator.html">Official configurator</a></p></details><details class="panel" style="margin:12px 0" open><summary style="cursor:pointer;font-weight:bold;font-size:20px">Lexus LBX</summary><p>Hybrid · Compact SUV · Current generation</p><div class="scroll"><table><thead><tr><th>Specification</th><th>Elegant</th><th>Cool</th></tr></thead><tbody><tr><td>Power</td><td>Unverified</td><td>Unverified</td></tr><tr><td>0–100 km/h</td><td>Unverified</td><td>9.6 s</td></tr><tr><td>Range / battery / efficiency</td><td>1.5L hybrid</td><td>1.5L hybrid</td></tr><tr><td>Drivetrain</td><td>Unverified</td><td>Unverified</td></tr><tr><td>Apple CarPlay</td><td>Wireless</td><td>Wireless</td></tr><tr><td>Android Auto</td><td>Supported</td><td>Supported</td></tr><tr><td>Infotainment</td><td>9.8″ touchscreen</td><td>9.8″ touchscreen</td></tr><tr><td>Premium audio</td><td>Unverified</td><td>Mark Levinson · verify fitment</td></tr><tr><td>Head-up display</td><td>Unverified</td><td>Unverified</td></tr></tbody></table></div><h3 style="margin-top:20px">Control guide</h3><details style="padding:8px 0;border-bottom:1px solid var(--line)"><summary>9.8-inch touchscreen</summary><p>Access multimedia, vehicle settings and smartphone integration.</p></details><details style="padding:8px 0;border-bottom:1px solid var(--line)"><summary>Apple CarPlay</summary><p>Wireless Apple CarPlay connects a compatible iPhone.</p></details><details style="padding:8px 0;border-bottom:1px solid var(--line)"><summary>Climate controls</summary><p>Adjust temperature, airflow and demisting.</p></details><details style="padding:8px 0;border-bottom:1px solid var(--line)"><summary>Steering wheel controls</summary><p>Operate media and equipped driver assistance; consult exact manual.</p></details><details style="padding:8px 0;border-bottom:1px solid var(--line)"><summary>Hybrid information</summary><p>View hybrid energy flow and driving efficiency where selected.</p></details><p><a href="https://www.lexus.com.sg/en/models/lbx.html">Official model and gallery</a></p><p><a href="https://www.lexus.com.sg/en/models/lbx/lbx-elegant.html">Elegant grade</a></p><p><a href="https://www.lexus.com.sg/en/models/lbx/lbx-cool.html">Cool grade</a></p><p><a href="https://www.lexus.com.sg/configure/models">Official configurator</a></p></details></main><footer>Independent research prototype · Singapore-market references reviewed 8 December 2026 · Confirm exact vehicle equipment with dealer.</footer><script>
